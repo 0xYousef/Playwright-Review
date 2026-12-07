@@ -1,0 +1,22 @@
+{
+  "name": "playwright-review",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xYousef/Playwright-Review.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/0xYousef/Playwright-Review/issues"
+  },
+  "homepage": "https://github.com/0xYousef/Playwright-Review#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
